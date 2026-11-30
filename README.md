@@ -2,6 +2,9 @@
 
 ### AI Builder & Solo Founder · 19 y/o from Istanbul
 
+### Latest project
+**[Said Who?](https://saidwho.online)** — an AI agent that traces a quote back to the earliest source it can find and shows every step with a link. Built on NVIDIA Nemotron via Nebius Token Factory for the Nebius x NVIDIA Global AI Hackathon. [Code](https://github.com/SelcukOzbilgi/saidwho) · [Devpost](https://devpost.com/software/said-who)
+
 - 🔭 I'm currently working on **Shuflow (AI automation agency) & CVFlow (AI-powered CV builder for Turkish job seekers)**
 
 - 🌱 I'm currently learning **Diving deeper into AI agent architecture and multi-agent workflows**
