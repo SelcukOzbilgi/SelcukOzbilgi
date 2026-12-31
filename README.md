@@ -18,7 +18,7 @@
 
 - **Jul 18, 2023** — Started the journey
 - **Oct 13, 2026** — Crossed 1,000 total contributions 🚀
-- **Dec 27, 2026** — Crossed 2,500 total contributions ⚡
+- **Dec 22, 2026** — Crossed 2,500 total contributions ⚡
 
 
 <h3 align="left">Connect with me:</h3>
